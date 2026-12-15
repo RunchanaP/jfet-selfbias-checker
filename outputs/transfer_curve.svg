@@ -1,0 +1,57 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'>
+  <style>text{font-family:Tahoma,Arial,sans-serif;fill:#17344b}</style>
+  <rect width='100%' height='100%' fill='#fbfdff'/>
+  <text x='400.0' y='28' text-anchor='middle' font-size='18' font-weight='700'>N-channel JFET Transfer Characteristic</text>
+  <text x='400.0' y='48' text-anchor='middle' font-size='12'>IDSS=8 mA, VP=-4 V (Shockley model, VP &lt;= VGS &lt;= 0)</text>
+  <line x1="80.00" y1="60" x2="80.00" y2="430" stroke="#d7e5ee" /><text x="80.00" y="452" text-anchor="middle" font-size="12">-4.00</text><line x1="252.50" y1="60" x2="252.50" y2="430" stroke="#d7e5ee" /><text x="252.50" y="452" text-anchor="middle" font-size="12">-3.00</text><line x1="425.00" y1="60" x2="425.00" y2="430" stroke="#d7e5ee" /><text x="425.00" y="452" text-anchor="middle" font-size="12">-2.00</text><line x1="597.50" y1="60" x2="597.50" y2="430" stroke="#d7e5ee" /><text x="597.50" y="452" text-anchor="middle" font-size="12">-1.00</text><line x1="770.00" y1="60" x2="770.00" y2="430" stroke="#d7e5ee" /><text x="770.00" y="452" text-anchor="middle" font-size="12">0.00</text><line x1="80" y1="430.00" x2="770" y2="430.00" stroke="#d7e5ee" /><text x="70" y="434.00" text-anchor="end" font-size="12">0.00</text><line x1="80" y1="337.50" x2="770" y2="337.50" stroke="#d7e5ee" /><text x="70" y="341.50" text-anchor="end" font-size="12">2.00</text><line x1="80" y1="245.00" x2="770" y2="245.00" stroke="#d7e5ee" /><text x="70" y="249.00" text-anchor="end" font-size="12">4.00</text><line x1="80" y1="152.50" x2="770" y2="152.50" stroke="#d7e5ee" /><text x="70" y="156.50" text-anchor="end" font-size="12">6.00</text><line x1="80" y1="60.00" x2="770" y2="60.00" stroke="#d7e5ee" /><text x="70" y="64.00" text-anchor="end" font-size="12">8.00</text>
+  <rect x='80' y='60' width='690' height='370' fill='none' stroke='#547087'/>
+  <polyline points='80.00,430.00 97.25,429.77 114.50,429.07 131.75,427.92 149.00,426.30 166.25,424.22 183.50,421.68 200.75,418.67 218.00,415.20 235.25,411.27 252.50,406.88 269.75,402.02 287.00,396.70 304.25,390.92 321.50,384.67 338.75,377.97 356.00,370.80 373.25,363.17 390.50,355.08 407.75,346.52 425.00,337.50 442.25,328.02 459.50,318.07 476.75,307.67 494.00,296.80 511.25,285.47 528.50,273.67 545.75,261.42 563.00,248.70 580.25,235.52 597.50,221.88 614.75,207.77 632.00,193.20 649.25,178.17 666.50,162.67 683.75,146.72 701.00,130.30 718.25,113.42 735.50,96.07 752.75,78.27 770.00,60.00' fill='none' stroke='#07766e' stroke-width='2.5'/>
+  <circle cx="80.00" cy="430.00" r="2.5" fill="#07766e" />
+<circle cx="97.25" cy="429.77" r="2.5" fill="#07766e" />
+<circle cx="114.50" cy="429.07" r="2.5" fill="#07766e" />
+<circle cx="131.75" cy="427.92" r="2.5" fill="#07766e" />
+<circle cx="149.00" cy="426.30" r="2.5" fill="#07766e" />
+<circle cx="166.25" cy="424.22" r="2.5" fill="#07766e" />
+<circle cx="183.50" cy="421.68" r="2.5" fill="#07766e" />
+<circle cx="200.75" cy="418.67" r="2.5" fill="#07766e" />
+<circle cx="218.00" cy="415.20" r="2.5" fill="#07766e" />
+<circle cx="235.25" cy="411.27" r="2.5" fill="#07766e" />
+<circle cx="252.50" cy="406.88" r="2.5" fill="#07766e" />
+<circle cx="269.75" cy="402.02" r="2.5" fill="#07766e" />
+<circle cx="287.00" cy="396.70" r="2.5" fill="#07766e" />
+<circle cx="304.25" cy="390.92" r="2.5" fill="#07766e" />
+<circle cx="321.50" cy="384.67" r="2.5" fill="#07766e" />
+<circle cx="338.75" cy="377.97" r="2.5" fill="#07766e" />
+<circle cx="356.00" cy="370.80" r="2.5" fill="#07766e" />
+<circle cx="373.25" cy="363.17" r="2.5" fill="#07766e" />
+<circle cx="390.50" cy="355.08" r="2.5" fill="#07766e" />
+<circle cx="407.75" cy="346.52" r="2.5" fill="#07766e" />
+<circle cx="425.00" cy="337.50" r="2.5" fill="#07766e" />
+<circle cx="442.25" cy="328.02" r="2.5" fill="#07766e" />
+<circle cx="459.50" cy="318.07" r="2.5" fill="#07766e" />
+<circle cx="476.75" cy="307.67" r="2.5" fill="#07766e" />
+<circle cx="494.00" cy="296.80" r="2.5" fill="#07766e" />
+<circle cx="511.25" cy="285.47" r="2.5" fill="#07766e" />
+<circle cx="528.50" cy="273.67" r="2.5" fill="#07766e" />
+<circle cx="545.75" cy="261.42" r="2.5" fill="#07766e" />
+<circle cx="563.00" cy="248.70" r="2.5" fill="#07766e" />
+<circle cx="580.25" cy="235.52" r="2.5" fill="#07766e" />
+<circle cx="597.50" cy="221.88" r="2.5" fill="#07766e" />
+<circle cx="614.75" cy="207.77" r="2.5" fill="#07766e" />
+<circle cx="632.00" cy="193.20" r="2.5" fill="#07766e" />
+<circle cx="649.25" cy="178.17" r="2.5" fill="#07766e" />
+<circle cx="666.50" cy="162.67" r="2.5" fill="#07766e" />
+<circle cx="683.75" cy="146.72" r="2.5" fill="#07766e" />
+<circle cx="701.00" cy="130.30" r="2.5" fill="#07766e" />
+<circle cx="718.25" cy="113.42" r="2.5" fill="#07766e" />
+<circle cx="735.50" cy="96.07" r="2.5" fill="#07766e" />
+<circle cx="752.75" cy="78.27" r="2.5" fill="#07766e" />
+<circle cx="770.00" cy="60.00" r="2.5" fill="#07766e" />
+  <line x1='80' y1='430.00' x2='770' y2='430.00' stroke='#7a8ea0' stroke-dasharray='4 4'/>
+  <text x='400.0' y='480' text-anchor='middle' font-size='14'>VGS (V)</text>
+  <text x='20' y='245.0' transform='rotate(-90 20 245.0)' text-anchor='middle' font-size='14'>ID (mA)</text>
+  <rect x='620' y='70' width='140' height='24' fill='#fff' stroke='#c7dae5'/>
+  <line x1='630' y1='82' x2='655' y2='82' stroke='#07766e' stroke-width='2.5'/>
+  <circle cx='643' cy='82' r='2.5' fill='#07766e'/>
+  <text x='662' y='86' font-size='12'>Shockley curve</text>
+</svg>

@@ -6,7 +6,7 @@ Python CLI tool (ENG29 2121 Lab 05) for checking N-channel JFET:
 
 ## Requirements
 - Python 3.10+ (`py --version`)
-- `matplotlib` (for PNG plot): `py -m pip install matplotlib`
+- `matplotlib` (optional, for PNG plot). If not installed, the program still works and saves an SVG plot fallback.
 
 ## Run (CLI)
 Default case (same as J4 parameters):
@@ -14,6 +14,8 @@ Default case (same as J4 parameters):
 ```powershell
 py src/main.py --idss 8 --vp -4 --vdd 15 --rd 2 --rs 1
 ```
+
+This prints transfer checks + self-bias result and saves a plot to `outputs/` (PNG if matplotlib is installed, otherwise SVG fallback).
 
 Show full transfer table:
 
